@@ -1,0 +1,57 @@
+.v-container .image-container {
+    border: 8px solid rgba(232,232,232,0.93);
+}
+
+.v-container > div {
+    flex: 1; /*equal width (50%)*/
+}
+
+.v-right {
+    gap: 0.5rem;
+}
+
+.accordion {
+    margin-top: 2rem;
+    border: none;
+}
+
+.accordionItem {
+    background: #FFF;
+    border: 0.8px solid rgba(128,128,128,0.143);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.accordionButton {
+    background-color: #FFF;
+    padding: 1rem;
+    width: 100%;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.icon {
+    padding: 10px;
+    background-color: #EEEEFF;
+    border-radius: 5px;
+}
+
+.icon svg {
+    fill: var(--blue); /*color didn't work because it's an svg*/
+}
+
+.accordionButton .primaryText {
+    font-size: 1.1rem;
+}
+
+@media screen and (max-width: 1024px) {
+     .v-container {
+        flex-direction: column;
+    }
+
+    @media screen and (max-width: 768px) {
+        .accordionButton .primaryText {
+            font-size: 0.8rem;
+        }
+    }
+}
